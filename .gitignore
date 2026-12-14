@@ -1,0 +1,20 @@
+# Environment files and local secrets
+.env
+.env.*
+!.env.example
+
+# Composer / PHP dependencies
+/vendor/
+composer.phar
+
+# Logs and test caches
+*.log
+.phpunit.result.cache
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
